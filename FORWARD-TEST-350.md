@@ -1,6 +1,3 @@
-SYSTEM @ 350/UNIT
-2023-05-08
-
 ![image](https://user-images.githubusercontent.com/127531384/236922225-701890ec-568d-4b08-a71b-160cb25d562a.png)
 
 
