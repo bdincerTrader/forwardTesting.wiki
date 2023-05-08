@@ -1,7 +1,5 @@
 SYSTEM @ 350/UNIT
 
-![image](https://user-images.githubusercontent.com/127531384/236919825-b061bc5e-0f92-4e17-b8bb-99e33eab7d63.png)
-
 ![image](https://user-images.githubusercontent.com/127531384/236919961-f86b2b53-13cb-453a-b745-f448dab169f3.png)
 
 ![image](https://user-images.githubusercontent.com/127531384/236920110-2c06721f-bb98-42fd-80ab-20a90737c072.png)
@@ -10,3 +8,8 @@ SYSTEM @ 350/UNIT
 
 REF.: BACKTEST
 ![image](https://user-images.githubusercontent.com/127531384/236920488-0174cc3b-4ed5-40a9-b2b3-cc2d62876a18.png)
+
+
+2023-05-08
+![image](https://user-images.githubusercontent.com/127531384/236919825-b061bc5e-0f92-4e17-b8bb-99e33eab7d63.png)
+
